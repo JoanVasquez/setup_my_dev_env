@@ -1,0 +1,130 @@
+{
+  "actions": [
+    {
+      "id": "User.DevSplitVertical",
+      "command": {
+        "action": "splitPane",
+        "split": "vertical",
+        "splitMode": "duplicate"
+      }
+    },
+    {
+      "id": "User.DevSplitHorizontal",
+      "command": {
+        "action": "splitPane",
+        "split": "horizontal",
+        "splitMode": "duplicate"
+      }
+    },
+    {
+      "id": "User.DevFocusleft",
+      "command": {
+        "action": "moveFocus",
+        "direction": "left"
+      }
+    },
+    {
+      "id": "User.DevFocusdown",
+      "command": {
+        "action": "moveFocus",
+        "direction": "down"
+      }
+    },
+    {
+      "id": "User.DevFocusup",
+      "command": {
+        "action": "moveFocus",
+        "direction": "up"
+      }
+    },
+    {
+      "id": "User.DevFocusright",
+      "command": {
+        "action": "moveFocus",
+        "direction": "right"
+      }
+    },
+    {
+      "id": "User.DevZoom",
+      "command": "togglePaneZoom"
+    },
+    {
+      "id": "User.DevClose",
+      "command": "closePane"
+    },
+    {
+      "id": "User.DevPrevTab",
+      "command": "prevTab"
+    },
+    {
+      "id": "User.DevNextTab",
+      "command": "nextTab"
+    }
+  ],
+  "keybindings": [
+    {
+      "keys": "alt+shift+v",
+      "id": "User.DevSplitVertical"
+    },
+    {
+      "keys": "alt+shift+s",
+      "id": "User.DevSplitHorizontal"
+    },
+    {
+      "keys": "alt+h",
+      "id": "User.DevFocusleft"
+    },
+    {
+      "keys": "alt+j",
+      "id": "User.DevFocusdown"
+    },
+    {
+      "keys": "alt+k",
+      "id": "User.DevFocusup"
+    },
+    {
+      "keys": "alt+l",
+      "id": "User.DevFocusright"
+    },
+    {
+      "keys": "alt+shift+z",
+      "id": "User.DevZoom"
+    },
+    {
+      "keys": "ctrl+shift+w",
+      "id": "User.DevClose"
+    },
+    {
+      "keys": "shift+left",
+      "id": "User.DevPrevTab"
+    },
+    {
+      "keys": "shift+right",
+      "id": "User.DevNextTab"
+    },
+    {
+      "keys": "ctrl+f",
+      "id": "unbound"
+    },
+    {
+      "keys": "ctrl+t",
+      "id": "unbound"
+    },
+    {
+      "keys": "ctrl+r",
+      "id": "unbound"
+    },
+    {
+      "keys": "alt+c",
+      "id": "unbound"
+    },
+    {
+      "keys": "ctrl+/",
+      "id": "unbound"
+    },
+    {
+      "keys": "ctrl+\\",
+      "id": "unbound"
+    }
+  ]
+}
